@@ -8,14 +8,14 @@
     window.onload = function() {
       var ua = navigator.userAgent || navigator.vendor || window.opera;
 
-      // 1. Samsung Galaxy Store लिंक (यहाँ अपना असली लिंक डालें)
-      var samsungUrl = "https://galaxystore.samsung.com/detail/YOUR_PACKAGE_NAME";
+      // 1. Samsung Galaxy Store लिंक (अभी अस्थायी रूप से Live Amazon लिंक)
+      var samsungUrl = "https://www.amazon.com/dp/B0HTK7QJBJ";
       
-      // 2. Amazon Appstore लिंक (यहाँ अपना Live Amazon लिंक/ASIN डालें)
-      var amazonUrl = "https://www.amazon.com/dp/YOUR_AMAZON_ASIN";
+      // 2. Amazon Appstore Live लिंक
+      var amazonUrl = "https://www.amazon.com/dp/B0HTK7QJBJ";
       
-      // 3. Google Play Store लिंक (यहाँ अपना असली Play Store लिंक डालें)
-      var playStoreUrl = "https://play.google.com/store/apps/details?id=YOUR_PACKAGE_NAME";
+      // 3. Google Play Store लिंक (अभी अस्थायी रूप से Live Amazon लिंक)
+      var playStoreUrl = "https://www.amazon.com/dp/B0HTK7QJBJ";
 
       // डिवाइस के हिसाब से ऑटो-रीडायरेक्ट
       if (/SamsungBrowser/i.test(ua) || /SM-/i.test(ua)) {
@@ -33,9 +33,9 @@
   <p style="color: #94a3b8; margin-bottom: 30px;">Redirecting to your store... or choose manually:</p>
   
   <div style="display: flex; flex-direction: column; gap: 15px; max-width: 280px; margin: 0 auto;">
-    <a href="https://play.google.com/store/apps/details?id=YOUR_PACKAGE_NAME" style="background: #2563eb; color: #ffffff; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: bold;">Google Play Store</a>
-    <a href="https://galaxystore.samsung.com/detail/YOUR_PACKAGE_NAME" style="background: #0284c7; color: #ffffff; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: bold;">Samsung Galaxy Store</a>
-    <a href="https://www.amazon.com/dp/YOUR_AMAZON_ASIN" style="background: #d97706; color: #ffffff; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: bold;">Amazon Appstore</a>
+    <a href="https://www.amazon.com/dp/B0HTK7QJBJ" style="background: #2563eb; color: #ffffff; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: bold;">Google Play Store</a>
+    <a href="https://www.amazon.com/dp/B0HTK7QJBJ" style="background: #0284c7; color: #ffffff; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: bold;">Samsung Galaxy Store</a>
+    <a href="https://www.amazon.com/dp/B0HTK7QJBJ" style="background: #d97706; color: #ffffff; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: bold;">Amazon Appstore</a>
   </div>
 </body>
 </html>
