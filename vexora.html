@@ -1,41 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vexora 3D: Neon Arrow Escape</title>
-  <script>
-    window.onload = function() {
-      var ua = navigator.userAgent || navigator.vendor || window.opera;
-
-      // 1. Samsung Galaxy Store लिंक (अभी अस्थायी रूप से Live Amazon लिंक)
-      var samsungUrl = "https://www.amazon.com/dp/B0HTK7QJBJ";
-      
-      // 2. Amazon Appstore Live लिंक
-      var amazonUrl = "https://www.amazon.com/dp/B0HTK7QJBJ";
-      
-      // 3. Google Play Store लिंक (अभी अस्थायी रूप से Live Amazon लिंक)
-      var playStoreUrl = "https://www.amazon.com/dp/B0HTK7QJBJ";
-
-      // डिवाइस के हिसाब से ऑटो-रीडायरेक्ट
-      if (/SamsungBrowser/i.test(ua) || /SM-/i.test(ua)) {
-        window.location.href = samsungUrl;
-      } else if (/Silk|KF/i.test(ua)) {
-        window.location.href = amazonUrl;
-      } else if (/android/i.test(ua)) {
-        window.location.href = playStoreUrl;
-      }
-    };
-  </script>
+  <title>Download Vexora 3D</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #111; color: #fff; padding: 35px 15px; }
+    h1 { margin-bottom: 8px; }
+    p { color: #ccc; margin-bottom: 25px; }
+    .btn { display: block; max-width: 320px; margin: 12px auto; padding: 14px; color: #fff; text-decoration: none; border-radius: 10px; font-weight: bold; font-size: 15px; }
+    .play { background: #01875f; }
+    .samsung { background: #1428a0; }
+    .oppo { background: #00925f; }
+    .apk { background: #e67e22; }
+  </style>
 </head>
-<body style="font-family: sans-serif; text-align: center; padding: 40px 20px; background: #0f172a; color: #ffffff;">
-  <h2>Vexora 3D: Neon Arrow Escape</h2>
-  <p style="color: #94a3b8; margin-bottom: 30px;">Redirecting to your store... or choose manually:</p>
-  
-  <div style="display: flex; flex-direction: column; gap: 15px; max-width: 280px; margin: 0 auto;">
-    <a href="https://www.amazon.com/dp/B0HTK7QJBJ" style="background: #2563eb; color: #ffffff; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: bold;">Google Play Store</a>
-    <a href="https://www.amazon.com/dp/B0HTK7QJBJ" style="background: #0284c7; color: #ffffff; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: bold;">Samsung Galaxy Store</a>
-    <a href="https://www.amazon.com/dp/B0HTK7QJBJ" style="background: #d97706; color: #ffffff; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: bold;">Amazon Appstore</a>
-  </div>
+<body>
+  <h1>Vexora 3D: Neon Arrow Escape</h1>
+  <p>अपना मोबाइल स्टोर चुनें या सीधे Chrome से APK डाउनलोड करें:</p>
+  <a class="btn play" href="https://play.google.com/store/apps/details?id=com.shashi.vexora3d.v2">Google Play Store (Coming Soon)</a>
+  <a class="btn samsung" href="https://galaxystore.samsung.com/detail/com.shashi.vexora3d.v2">Samsung Galaxy Store</a>
+  <a class="btn oppo" href="YOUR_OPPO_STORE_LINK">OPPO / Realme / OnePlus</a>
+  <a class="btn apk" href="YOUR_VEXORA_GITHUB_APK_LINK">Direct Download APK (Chrome / All Android)</a>
 </body>
 </html>
